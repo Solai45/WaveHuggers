@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Surfing Lessons Los Angeles & San Diego | Wavehuggers</title>
+
+    <!-- Bootstarp-icon-CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <!-- font-family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- AOS.js -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <div>
+      <header class="flex justify-between items-center px-5">
+        <div class="w-[300px] h-[142px]">
+          <img
+            src="./Assets/Logo.png"
+            alt="Logo"
+            class="w-full h-full object-contain"
+          />
+        </div>
+        <nav class="lg:inline-block hidden">
+          <ul
+            class="flex justify-evenly items-center xl:gap-10 gap-3 uppercase text-sm font-bold text-cyan-500"
+          >
+            <li>
+              <a href="" class="hover:text-orange-400">Home</a>
+            </li>
+            <li class="group relative">
+              <a href="" class="hover:text-orange-400">
+                About
+                <i class="bi bi-caret-down-fill"></i>
+              </a>
+              <ul
+                class="absolute top-0 p-2 bg-white shadow-lg hidden group-hover:block mt-4 w-48"
+              >
+                <li class="p-2 hover:bg-gray-200"><a href="">About</a></li>
+                <li class="p-2 hover:bg-gray-200">
+                  <a href="">our beaches</a>
+                </li>
+                <li class="p-2 hover:bg-gray-200"><a href="">faq</a></li>
+                <li class="p-2 hover:bg-gray-200"><a href="">contact us</a></li>
+                <li class="p-2 hover:bg-gray-200"><a href="">Surf blog</a></li>
+              </ul>
+            </li>
+            <li>
+              <a href="" class="hover:text-orange-400">surf Lessons</a>
+            </li>
+            <li>
+              <a href="" class="hover:text-orange-400">camp</a>
+            </li>
+            <li>
+              <a href="" class="hover:text-orange-400">surf therapy</a>
+            </li>
+            <li class="group relative">
+              <a href="" class="hover:text-orange-400">
+                event
+                <i class="bi bi-caret-down-fill"></i>
+              </a>
+              <ul
+                class="absolute top-0 -left-22 p-2 bg-white shadow-lg hidden group-hover:block mt-4 w-48"
+              >
+                <li class="p-2 hover:bg-gray-200">
+                  <a href="">community events</a>
+                </li>
+                <li class="p-2 hover:bg-gray-200">
+                  <a href="">function events</a>
+                </li>
+                <li class="p-2 hover:bg-gray-200"><a href="">adventures</a></li>
+              </ul>
+            </li>
+            <li>
+              <a
+                href=""
+                class="font-semibold text-white bg-sky-800 text-sm px-5 py-2 rounded-3xl text-center flex hover:bg-sky-900"
+                >Pricing and reservation</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <div class="lg:hidden">
+          <i class="bi bi-list text-5xl text-cyan-500"></i>
+        </div>
+      </header>
+      <section>
+        <div
+          class="bg-[url(Assets/header-bg.jpg)] bg-cover bg-center min-h-[80vh] py-10 flex items-end"
+        >
+          <div class="container mx-auto text-center py-10 px-5">
+            <h1
+              class="md:text-5xl text-3xl text-cyan-100 drop-shadow-[3px_3px_6px_rgba(0,0,0,0.9)] font-bold mb-2"
+            >
+              Learn to Surf in Southern California
+            </h1>
+            <div
+              class="md:text-xl text-lg text-slate-100 drop-shadow-[3px_3px_6px_rgba(0,0,0,0.9)] md:font-semibold mb-2"
+            >
+              Eco-centered surf lessons, kids camps, surf therapy and events,
+              from the beaches of Los Angeles to San Diego
+            </div>
+            <button
+              class="px-5 py-2 uppercase text-sm rounded-3xl mt-2 bg-amber-400 cursor-pointer hover:bg-amber-500"
+            >
+              surf with us
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="relative">
+        <div class="bg-[url(Assets/sand.jpg)] bg-cover bg-center py-16 px-5">
+          <div class="container mx-auto">
+            <div class="text-center mb-8">
+              <h2 class="md:text-4xl text-3xl font-bold text-sky-800 mb-3">
+                Come Surf with Us
+              </h2>
+              <p class="md:text-lg text-gray-900 md:font-semibold">
+                Learn to surf in Southern California with our team of CPR and
+                First Aid Certified instructors. All gear included!
+              </p>
+            </div>
+            <div
+              class="max-w-5xl mx-auto grid lg:grid-cols-4 md:grid-cols-2 my-10 gap-3"
+            >
+              <div class="text-center flex flex-col my-6">
+                <img
+                  src="./Assets/lesson/image-1.jpg"
+                  alt="banner"
+                  class="rounded-full size-54 shadow-2xl mb-4 mx-auto"
+                  data-aos="zoom-in"
+                  data-aos-duration="2000"
+                />
+                <h3 class="text-sky-800 text-xl uppercase font-bold mb-4">
+                  Private LESSONS & Beginner Packages
+                </h3>
+                <p class="text-gray-700 my-auto">
+                  We offer 1:1 private surf lessons, group, community, and video
+                  surf lessons for every skill level!
+                </p>
+                <button
+                  class="px-5 py-2 uppercase rounded-3xl mt-2 bg-orange-500 text-white cursor-pointer hover:bg-orange-600 w-fit mt-auto mx-auto"
+                  data-aos="fade-up"
+                  data-aos-duration="2000"
+                >
+                  book a lesson
+                </button>
+              </div>
+              <div class="text-center flex flex-col my-6">
+                <img
+                  src="./Assets/lesson/image-2.jpg"
+                  alt="banner"
+                  class="rounded-full size-54 shadow-2xl mb-4 mx-auto"
+                  data-aos="zoom-in"
+                  data-aos-duration="2000"
+                />
+                <h3 class="text-sky-800 text-xl uppercase font-bold mb-4">
+                  Kids Camps
+                </h3>
+                <p class="text-gray-700 my-auto">
+                  Join us for after-school, spring break, and summer surf camps
+                  in Huntington Beach. All skill levels are welcome!
+                </p>
+                <button
+                  class="px-5 py-2 uppercase rounded-3xl mt-2 bg-orange-500 text-white cursor-pointer hover:bg-orange-600 w-fit mt-auto mx-auto"
+                  data-aos="fade-up"
+                  data-aos-duration="2000"
+                >
+                  join kids camp
+                </button>
+              </div>
+              <div class="text-center flex flex-col my-6">
+                <img
+                  src="./Assets/lesson/image-3.jpg"
+                  alt="banner"
+                  class="rounded-full size-54 shadow-2xl mb-4 mx-auto"
+                  data-aos="zoom-in"
+                  data-aos-duration="2000"
+                />
+                <h3 class="text-sky-800 text-xl uppercase font-bold mb-4">
+                  SURF THERAPY
+                </h3>
+                <p class="text-gray-700 my-auto">
+                  Dive into self-love, sea-love, and surf sisterhood with the
+                  Groundswell Community Project.
+                </p>
+                <button
+                  class="px-5 py-2 uppercase rounded-3xl mt-2 bg-orange-500 text-white cursor-pointer hover:bg-orange-600 w-fit mt-auto mx-auto"
+                  data-aos="fade-up"
+                  data-aos-duration="2000"
+                >
+                  reopeneing soon
+                </button>
+              </div>
+              <div class="text-center flex flex-col my-6">
+                <img
+                  src="./Assets/lesson/image-4.jpg"
+                  alt="banner"
+                  class="rounded-full size-54 shadow-2xl mb-4 mx-auto"
+                  data-aos="zoom-in"
+                  data-aos-duration="2000"
+                />
+                <h3 class="text-sky-800 text-xl uppercase font-bold mb-4">
+                  Group Events
+                </h3>
+                <p class="text-gray-700 my-auto">
+                  Create memories that last a lifetime with our unique
+                  surf-related activities including bachelor/bachelorette
+                  parties, corporate events, and beach clean.
+                </p>
+                <button
+                  class="px-5 py-2 uppercase rounded-3xl mt-2 bg-orange-500 text-white cursor-pointer hover:bg-orange-600 w-fit mt-top mx-auto"
+                  data-aos="fade-up"
+                  data-aos-duration="2000"
+                >
+                  play and event
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="w-full">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 283.5 27.8"
+            preserveAspectRatio="none"
+            style="
+              width: 100%;
+              height: 105px;
+              display: block;
+              position: absolute;
+              bottom: 0;
+              transform: rotate(180deg);
+            "
+          >
+            <path
+              class="boldgrid-shape-fill"
+              d="M283.5,9.7c0,0-7.3,4.3-14,4.6c-6.8,0.3-12.6,0-20.9-1.5c-11.3-2-33.1-10.1-44.7-5.7 s-12.1,4.6-18,7.4c-6.6,3.2-20,9.6-36.6,9.3C131.6,23.5,99.5,7.2,86.3,8c-1.4,0.1-6.6,0.8-10.5,2c-3.8,1.2-9.4,3.8-17,4.7 c-3.2,0.4-8.3,1.1-14.2,0.9c-1.5-0.1-6.3-0.4-12-1.6c-5.7-1.2-11-3.1-15.8-3.7C6.5,9.2,0,10.8,0,10.8V0h283.5V9.7z M260.8,11.3 c-0.7-1-2-0.4-4.3-0.4c-2.3,0-6.1-1.2-5.8-1.1c0.3,0.1,3.1,1.5,6,1.9C259.7,12.2,261.4,12.3,260.8,11.3z M242.4,8.6 c0,0-2.4-0.2-5.6-0.9c-3.2-0.8-10.3-2.8-15.1-3.5c-8.2-1.1-15.8,0-15.1,0.1c0.8,0.1,9.6-0.6,17.6,1.1c3.3,0.7,9.3,2.2,12.4,2.7 C239.9,8.7,242.4,8.6,242.4,8.6z M185.2,8.5c1.7-0.7-13.3,4.7-18.5,6.1c-2.1,0.6-6.2,1.6-10,2c-3.9,0.4-8.9,0.4-8.8,0.5 c0,0.2,5.8,0.8,11.2,0c5.4-0.8,5.2-1.1,7.6-1.6C170.5,14.7,183.5,9.2,185.2,8.5z M199.1,6.9c0.2,0-0.8-0.4-4.8,1.1 c-4,1.5-6.7,3.5-6.9,3.7c-0.2,0.1,3.5-1.8,6.6-3C197,7.5,199,6.9,199.1,6.9z M283,6c-0.1,0.1-1.9,1.1-4.8,2.5s-6.9,2.8-6.7,2.7 c0.2,0,3.5-0.6,7.4-2.5C282.8,6.8,283.1,5.9,283,6z M31.3,11.6c0.1-0.2-1.9-0.2-4.5-1.2s-5.4-1.6-7.8-2C15,7.6,7.3,8.5,7.7,8.6 C8,8.7,15.9,8.3,20.2,9.3c2.2,0.5,2.4,0.5,5.7,1.6S31.2,11.9,31.3,11.6z M73,9.2c0.4-0.1,3.5-1.6,8.4-2.6c4.9-1.1,8.9-0.5,8.9-0.8 c0-0.3-1-0.9-6.2-0.3S72.6,9.3,73,9.2z M71.6,6.7C71.8,6.8,75,5.4,77.3,5c2.3-0.3,1.9-0.5,1.9-0.6c0-0.1-1.1-0.2-2.7,0.2 C74.8,5.1,71.4,6.6,71.6,6.7z M93.6,4.4c0.1,0.2,3.5,0.8,5.6,1.8c2.1,1,1.8,0.6,1.9,0.5c0.1-0.1-0.8-0.8-2.4-1.3 C97.1,4.8,93.5,4.2,93.6,4.4z M65.4,11.1c-0.1,0.3,0.3,0.5,1.9-0.2s2.6-1.3,2.2-1.2s-0.9,0.4-2.5,0.8C65.3,10.9,65.5,10.8,65.4,11.1 z M34.5,12.4c-0.2,0,2.1,0.8,3.3,0.9c1.2,0.1,2,0.1,2-0.2c0-0.3-0.1-0.5-1.6-0.4C36.6,12.8,34.7,12.4,34.5,12.4z M152.2,21.1 c-0.1,0.1-2.4-0.3-7.5-0.3c-5,0-13.6-2.4-17.2-3.5c-3.6-1.1,10,3.9,16.5,4.1C150.5,21.6,152.3,21,152.2,21.1z"
+              style="fill: #fff; transform: scaleX(1); transform-origin: center"
+              data-scalex="1"
+            ></path>
+            <path
+              class="boldgrid-shape-fill"
+              d="M269.6,18c-0.1-0.1-4.6,0.3-7.2,0c-7.3-0.7-17-3.2-16.6-2.9c0.4,0.3,13.7,3.1,17,3.3 C267.7,18.8,269.7,18,269.6,18z"
+              style="fill: #fff; transform: scaleX(1); transform-origin: center"
+              data-scalex="1"
+            ></path>
+            <path
+              class="boldgrid-shape-fill"
+              d="M227.4,9.8c-0.2-0.1-4.5-1-9.5-1.2c-5-0.2-12.7,0.6-12.3,0.5c0.3-0.1,5.9-1.8,13.3-1.2 S227.6,9.9,227.4,9.8z"
+              style="fill: #fff; transform: scaleX(1); transform-origin: center"
+              data-scalex="1"
+            ></path>
+            <path
+              class="boldgrid-shape-fill"
+              d="M204.5,13.4c-0.1-0.1,2-1,3.2-1.1c1.2-0.1,2,0,2,0.3c0,0.3-0.1,0.5-1.6,0.4 C206.4,12.9,204.6,13.5,204.5,13.4z"
+              style="fill: #fff; transform: scaleX(1); transform-origin: center"
+              data-scalex="1"
+            ></path>
+            <path
+              class="boldgrid-shape-fill"
+              d="M201,10.6c0-0.1-4.4,1.2-6.3,2.2c-1.9,0.9-6.2,3.1-6.1,3.1c0.1,0.1,4.2-1.6,6.3-2.6 S201,10.7,201,10.6z"
+              style="fill: #fff; transform: scaleX(1); transform-origin: center"
+              data-scalex="1"
+            ></path>
+            <path
+              class="boldgrid-shape-fill"
+              d="M154.5,26.7c-0.1-0.1-4.6,0.3-7.2,0c-7.3-0.7-17-3.2-16.6-2.9c0.4,0.3,13.7,3.1,17,3.3 C152.6,27.5,154.6,26.8,154.5,26.7z"
+              style="fill: #fff; transform: scaleX(1); transform-origin: center"
+              data-scalex="1"
+            ></path>
+            <path
+              class="boldgrid-shape-fill"
+              d="M41.9,19.3c0,0,1.2-0.3,2.9-0.1c1.7,0.2,5.8,0.9,8.2,0.7c4.2-0.4,7.4-2.7,7-2.6 c-0.4,0-4.3,2.2-8.6,1.9c-1.8-0.1-5.1-0.5-6.7-0.4S41.9,19.3,41.9,19.3z"
+              style="fill: #fff; transform: scaleX(1); transform-origin: center"
+              data-scalex="1"
+            ></path>
+            <path
+              class="boldgrid-shape-fill"
+              d="M75.5,12.6c0.2,0.1,2-0.8,4.3-1.1c2.3-0.2,2.1-0.3,2.1-0.5c0-0.1-1.8-0.4-3.4,0 C76.9,11.5,75.3,12.5,75.5,12.6z"
+              style="fill: #fff; transform: scaleX(1); transform-origin: center"
+              data-scalex="1"
+            ></path>
+            <path
+              class="boldgrid-shape-fill"
+              d="M15.6,13.2c0-0.1,4.3,0,6.7,0.5c2.4,0.5,5,1.9,5,2c0,0.1-2.7-0.8-5.1-1.4 C19.9,13.7,15.7,13.3,15.6,13.2z"
+              style="fill: #fff; transform: scaleX(1); transform-origin: center"
+              data-scalex="1"
+            ></path>
+          </svg>
+        </div>
+      </section>
+      <section>
+        <div class="container mx-auto pt-5 mb-10 px-5">
+          <h2
+            class="text-center md:text-6xl text-3xl font-bold text-orange-300 mb-5"
+          >
+            Women’s Community Surf Classes
+          </h2>
+          <div
+            class="mx-auto max-w-5xl text-center md:text-xl text-lg md:font-bold text-sky-800 mb-5"
+          >
+            Join our advanced beginner/intermediate surf community class to
+            connect with fellow women surfers at the same skill level. Enhance
+            your skills together in a supportive and fun environment!
+          </div>
+          <button
+            class="px-5 py-2 uppercase rounded-3xl mt-2 bg-orange-500 text-white cursor-pointer hover:bg-orange-600 md:text-2xl text-lg block mx-auto my-10"
+          >
+            learn more
+          </button>
+          <div>
+            <h3
+              class="text-center md:text-5xl text-2xl font-bold text-sky-800 my-5"
+            >
+              Upcoming Classes:
+            </h3>
+            <div
+              class="grid md:grid-cols-3 max-w-5xl mx-auto h-full py-15 gap-5"
+            >
+              <div
+                class="text-center p-5 bg-teal-400 border-t-9 border-t-amber-400 relative"
+              >
+                <div
+                  class="rounded-full w-fit px-2 py-1 text-center text-3xl bg-amber-400 absolute -top-6 left-1/2 -translate-x-1/2"
+                >
+                  <i class="bi bi-person-standing"></i>
+                </div>
+                <p class="md:text-4xl text-2xl text-white font-bold mb-3 mt-2">
+                  La Jolla
+                </p>
+                <p class="text-xl text-white md:font-bold mb-3">
+                  February 14th
+                </p>
+                <p class="text-lg text-white md:font-bold mb-2">
+                  Time: 7:00 AM
+                </p>
+                <p class="text-lg text-white md:font-bold mb-3">Tourmaline</p>
+                <button
+                  class="px-9 py-2 bg-gradient-to-b from-sky-800 to-sky-700 hover:from-sky-700 hover:to-sky-800 rounded-md text-white cursor-pointer"
+                >
+                  Sign Up Now!
+                </button>
+              </div>
+              <div
+                class="text-center p-5 bg-teal-400 border-t-9 border-t-amber-400 relative"
+              >
+                <div
+                  class="rounded-full w-fit px-2 py-1 text-center text-3xl bg-amber-400 absolute -top-6 left-1/2 -translate-x-1/2"
+                >
+                  <i class="bi bi-person-standing"></i>
+                </div>
+                <p class="md:text-4xl text-2xl text-white font-bold mb-3 mt-2">
+                  Encinitas
+                </p>
+                <p class="text-xl text-white md:font-bold mb-3">
+                  February 15th
+                </p>
+                <p class="text-lg text-white md:font-bold mb-2">
+                  Time: 12:00 PM
+                </p>
+                <p class="text-lg text-white md:font-bold mb-3">
+                  Grandview Beach
+                </p>
+                <button
+                  class="px-9 py-2 bg-gradient-to-b from-sky-800 to-sky-700 hover:from-sky-700 hover:to-sky-800 rounded-md text-white cursor-pointer"
+                >
+                  Sign Up Now!
+                </button>
+              </div>
+              <div
+                class="text-center p-5 bg-teal-400 border-t-9 border-t-amber-400 relative"
+              >
+                <div
+                  class="rounded-full w-fit px-2 py-1 text-center text-3xl bg-amber-400 absolute -top-6 left-1/2 -translate-x-1/2"
+                >
+                  <i class="bi bi-person-standing"></i>
+                </div>
+                <p class="md:text-4xl text-2xl text-white font-bold mb-3 mt-2">
+                  El Porto
+                </p>
+                <p class="text-xl text-white md:font-bold mb-3">
+                  February 15th
+                </p>
+                <p class="text-lg text-white md:font-bold mb-2">
+                  Time: 8:00 AM
+                </p>
+                <p class="text-lg text-white md:font-bold mb-3">45th Street</p>
+                <button
+                  class="px-9 py-2 bg-gradient-to-b from-sky-800 to-sky-700 hover:from-sky-700 hover:to-sky-800 rounded-md text-white cursor-pointer"
+                >
+                  Sign Up Now!
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="grid md:grid-cols-3 max-w-5xl mx-auto pt-15 gap-10">
+            <div data-aos="fade-left" data-aos-duration="2500">
+              <div class="flex gap-3 justify-center mb-5">
+                <i class="bi bi-star-fill text-amber-500 text-2xl"></i>
+                <i class="bi bi-star-fill text-amber-500 text-2xl"></i>
+                <i class="bi bi-star-fill text-amber-500 text-2xl"></i>
+                <i class="bi bi-star-fill text-amber-500 text-2xl"></i>
+                <i class="bi bi-star-fill text-amber-500 text-2xl"></i>
+              </div>
+              <h3 class="text-sky-800 text-2xl font-semibold mb-4 text-center">
+                Best Experience!
+              </h3>
+              <p class="font-light leading-7 italic mb-4">
+                “I couldn’t have asked for a better experience! It was
+                absolutely my first time ever being on a surfboard and my
+                instructor was knowledgeable and patient! I felt safe the entire
+                time and never got too frustrated. Thanks to excellent coaching
+                I stood up a few times before the end of the lesson! I was
+                beyond excited! Would definitely book another lesson with them!”
+              </p>
+              <div>
+                <span class="text-sky-800 font-semibold">Hayley M.,</span>
+                <span class="font-light">Los Angeles</span>
+              </div>
+            </div>
+            <div data-aos="zoom-in" data-aos-duration="2500">
+              <div class="flex gap-3 justify-center mb-5">
+                <i class="bi bi-star-fill text-amber-500 text-2xl"></i>
+                <i class="bi bi-star-fill text-amber-500 text-2xl"></i>
+                <i class="bi bi-star-fill text-amber-500 text-2xl"></i>
+                <i class="bi bi-star-fill text-amber-500 text-2xl"></i>
+                <i class="bi bi-star-fill text-amber-500 text-2xl"></i>
+              </div>
+              <h3 class="text-sky-800 text-2xl font-semibold mb-4 text-center">
+                Coolest thing!
+              </h3>
+              <p class="font-light leading-7 italic mb-4">
+                “Hands down one of the coolest things I’ve ever done. My
+                instructor was not only knowledgeable but so much fun! I
+                recommend Wavehuggers for all first time surfers like myself.
+                It’s worth every penny and you won’t regret it!”
+              </p>
+              <div>
+                <span class="text-sky-800 font-semibold">Marayah G., </span>
+                <span class="font-light">Irvine CA</span>
+              </div>
+            </div>
+            <div data-aos="fade-right" data-aos-duration="2500">
+              <div class="flex gap-3 justify-center mb-5">
+                <i class="bi bi-star-fill text-amber-500 text-2xl"></i>
+                <i class="bi bi-star-fill text-amber-500 text-2xl"></i>
+                <i class="bi bi-star-fill text-amber-500 text-2xl"></i>
+                <i class="bi bi-star-fill text-amber-500 text-2xl"></i>
+                <i class="bi bi-star-fill text-amber-500 text-2xl"></i>
+              </div>
+              <h3 class="text-sky-800 text-2xl font-semibold mb-4 text-center">
+                Good Time!
+              </h3>
+              <p class="font-light leading-7 italic mb-4">
+                “Had such a good time surfing in Orange County with my friends!
+                They have good instructor ratios, 1:4. We all got up a bunch of
+                times and felt safe! Everyone I’ve dealt with at the company has
+                been so nice and cares for the beaches and ocean! Thanks for a
+                great time!!”
+              </p>
+              <div>
+                <span class="text-sky-800 font-semibold">Hayley M.,</span>
+                <span class="font-light">Los Angeles</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="max-w-[98%] mx-auto my-10">
+        <div
+          class="bg-[url(Assets/save-seals.jpg)] bg-cover bg-[50%_6%] min-h-[50vh] py-10 relative px-5"
+        >
+          <div
+            class="md:max-w-md p-10 text-white bg-teal-500 rounded-3xl xl:absolute -top-12 left-2/4"
+            data-aos="flip-left"
+            data-aos-easing="ease-out-cubic"
+            data-aos-duration="2000"
+          >
+            <div class="relative">
+              <h2 class="md:text-4xl text-2xl font-semibold mb-4">
+                Our Mission
+              </h2>
+              <div class="leading-7">
+                Wavehuggers is an ocean-conscious surf school on a mission to
+                teach people how to protect and enjoy the waves we love! One of
+                the ways we do this is by donating the price of 1lb of fish to
+                the Marine Mammal Care Center, per lesson.
+              </div>
+              <button
+                class="px-5 py-2 uppercase text-sm text-gray-900 rounded-3xl mt-2 bg-amber-400 cursor-pointer hover:bg-amber-500 absolute -bottom-15 right-0"
+              >
+                learn more
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="container mx-auto flex flex-wrap justify-center items-center gap-6 my-5"
+        >
+          <img
+            src="./Assets/Footer-logo/logo-1.jpg"
+            alt="logo 1"
+            class="h-[100px] w-[100px] object-contain"
+            data-aos="zoom-in"
+            data-aos-duration="2000"
+          />
+          <img
+            src="./Assets/Footer-logo/logo-2.png"
+            alt="logo 2"
+            class="h-[100px] w-[150px] object-contain"
+            data-aos="zoom-in"
+            data-aos-duration="2000"
+          />
+          <img
+            src="./Assets/Footer-logo/logo-3.png"
+            alt="logo 3"
+            class="h-[64px] w-[300px] object-contain"
+            data-aos="zoom-in"
+            data-aos-duration="2000"
+          />
+          <img
+            src="./Assets/Footer-logo/logo-4.png"
+            alt="logo 4"
+            class="h-[64px] w-[300px] object-contain"
+            data-aos="zoom-in"
+            data-aos-duration="2000"
+          />
+          <img
+            src="./Assets/Footer-logo/logo-5.png"
+            alt="logo 5"
+            class="h-[64px] w-[300px] object-contain"
+            data-aos="zoom-in"
+            data-aos-duration="2000"
+          />
+        </div>
+
+        <div
+          class="container mx-auto h-[1px] bg-gradient-to-r from-transparent via-gray-500 to-transparent"
+        ></div>
+      </section>
+      <section>
+        <div class="container mx-auto text-center mt-15 px-5">
+          <h2 class="md:text-4xl text-2xl font-bold text-sky-800 mb-4">
+            The Latest: Surfing in Southern California
+          </h2>
+          <div class="grid md:grid-cols-5 gap-3 my-10">
+            <div
+              class="group relative hover:opacity-80 cursor-pointer hover:opacity-70"
+              data-aos="zoom-in"
+              data-aos-duration="1500"
+            >
+              <img
+                src="./Assets/surf/image-1.webp"
+                alt="banner"
+                class="w-full h-auto aspect-square object-cover cursor-pointer"
+              />
+              <i
+                class="bi bi-play-fill absolute inset-0 text-7xl text-white flex items-center justify-center"
+              ></i>
+            </div>
+            <img
+              src="./Assets/surf/image-2.webp"
+              alt="banner"
+              class="w-full h-auto aspect-square object-cover hover:opacity-80 cursor-pointer"
+              data-aos="zoom-in"
+              data-aos-duration="1500"
+            />
+            <div
+              class="group relative hover:opacity-80 cursor-pointer hover:opacity-70"
+              data-aos="zoom-in"
+              data-aos-duration="1500"
+            >
+              <img
+                src="./Assets/surf/image-3.webp"
+                alt="banner"
+                class="w-full h-auto aspect-square object-cover"
+              />
+              <i
+                class="bi bi-images absolute top-0 right-0 text-3xl text-white p-3"
+              ></i>
+            </div>
+
+            <img
+              src="./Assets/surf/image-4.webp"
+              alt="banner"
+              class="w-full h-auto aspect-square object-cover cursor-pointer"
+              data-aos="zoom-in"
+              data-aos-duration="1500"
+            />
+            <img
+              src="./Assets/surf/image-5.webp"
+              alt="banner"
+              class="w-full h-auto aspect-square object-cover hover:opacity-80 cursor-pointer"
+              data-aos="zoom-in"
+              data-aos-duration="1500"
+            />
+          </div>
+        </div>
+      </section>
+      <footer class="bg-teal-400">
+        <div class="py-10 grid lg:grid-cols-[1fr_4fr] container mx-auto px-5">
+          <div class="w-[200px] h-[200px]">
+            <img
+              src="./Assets/logo-footer.png"
+              alt="Logo"
+              class="w-full h-full mx-auto"
+            />
+          </div>
+          <div class="grid md:grid-cols-4 gap-3">
+            <div class="md:text-center mb-3">
+              <p class="font-bold uppercase text-lg text-white mb-4">surf</p>
+              <ul class="leading-9 text-white">
+                <li class="cursor-pointer hover:text-amber-800 hover:underline">
+                  Surf Lessons
+                </li>
+                <li class="cursor-pointer hover:text-amber-800 hover:underline">
+                  Surf Camp
+                </li>
+                <li class="cursor-pointer hover:text-amber-800 hover:underline">
+                  Private Events
+                </li>
+                <li class="cursor-pointer hover:text-amber-800 hover:underline">
+                  Adventures
+                </li>
+                <li class="cursor-pointer hover:text-amber-800 hover:underline">
+                  Community Events
+                </li>
+              </ul>
+            </div>
+            <div class="md:text-center mb-3">
+              <p class="font-bold uppercase text-lg text-white mb-4">info</p>
+              <ul class="leading-9 text-white">
+                <li class="cursor-pointer hover:text-amber-800 hover:underline">
+                  Our Beaches
+                </li>
+                <li class="cursor-pointer hover:text-amber-800 hover:underline">
+                  About
+                </li>
+                <li class="cursor-pointer hover:text-amber-800 hover:underline">
+                  Join our Team
+                </li>
+                <li class="cursor-pointer hover:text-amber-800 hover:underline">
+                  Contact Us
+                </li>
+                <li class="cursor-pointer hover:text-amber-800 hover:underline">
+                  Surf Blog
+                </li>
+                <li class="cursor-pointer hover:text-amber-800 hover:underline">
+                  Cancellation Policy
+                </li>
+              </ul>
+            </div>
+            <div class="md:text-center mb-3">
+              <p class="font-bold uppercase text-lg text-white mb-10">Social</p>
+              <div class="flex md:justify-center items-center gap-10">
+                <div
+                  class="p-3 rounded-full bg-white text-teal-400 text-lg cursor-pointer hover:opacity-95"
+                >
+                  <i class="bi bi-instagram"></i>
+                </div>
+                <div
+                  class="p-3 rounded-full bg-white text-teal-400 text-lg cursor-pointer hover:opacity-95"
+                >
+                  <i class="bi bi-facebook"></i>
+                </div>
+              </div>
+            </div>
+            <div class="leading-7 mb-3 text-white items-end">
+              <p>Join us in Los Angeles, Orange County, & San Diego Lessons</p>
+              <p>Open 7 Days a Week</p>
+              <p>Bookings & Reservations: 9am – 6pm</p>
+              <p class="mb-3">Available: 8am – Sunset</p>
+              <a href="#" class="font-bold mb-9 hover:underline"
+                >Call or text: 310-910-9099</a
+              >
+              <div class="text-right text-sky-800 font-bold">
+                <p class="hover:underline cursor-pointer">
+                  Cancellation Policy
+                </p>
+                <p class="hover:underline cursor-pointer">Privacy Policy</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <!-- AOS.js -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Script -->
+    <script src="./app.js"></script>
+  </body>
+</html>
